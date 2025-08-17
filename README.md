@@ -62,7 +62,7 @@ The architecture ensures scalability, fault tolerance, and secure resource acces
 
 ## 📊 Architecture Diagram
 
-<img width="1536" height="1024" alt="Architecture" src="https://github.com/user-attachments/assets/97522a38-dc90-4b05-85f3-9346ad7c4053" />
+<https://github.com/Aly-shehata2/AWS-Project/blob/main/Architecture.png>
 
 
 
