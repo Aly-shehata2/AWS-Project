@@ -62,7 +62,8 @@ The architecture ensures scalability, fault tolerance, and secure resource acces
 
 ## 📊 Architecture Diagram
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d039928a-ec21-4905-8707-85e6ec2988ed" />
+<img width="1536" height="1024" alt="Architecture" src="https://github.com/user-attachments/assets/97522a38-dc90-4b05-85f3-9346ad7c4053" />
+
 
 
 ---
